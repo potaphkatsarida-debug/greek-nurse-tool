@@ -1,0 +1,9 @@
+{
+  "name": "Νοσηλευτική Λογοδοσία AI",
+  "short_name": "ΛογοδοσίαAI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#155e75",
+  "icons": []
+}
